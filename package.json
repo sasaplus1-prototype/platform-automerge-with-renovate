@@ -32,6 +32,6 @@
     "test": "true"
   },
   "dependencies": {
-    "hono": "4.13.22"
+    "hono": "4.13.23"
   }
 }
